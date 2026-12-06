@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import '../models/evento.dart';
 
 class EventoService {
-  static const String baseUrl = 'http://192.168.0.50:3000/eventos';
+  static const String baseUrl = 'http://10.0.2.2:3000/eventos';
 
   Future<List<Evento>> listarEventos() async {
     final response = await http.get(Uri.parse(baseUrl));
@@ -65,6 +65,7 @@ class EventoService {
     }
   }
 }
+
 
 
 
